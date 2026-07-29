@@ -3,7 +3,7 @@
 
 # Hi there! 👋
 
-I'm **Diego Leal**, a Software Engineer passionate about building products that solve real-world problems.
+I'm **Diego Leal**, a Telecomunication Engineer passionate about building products that solve real-world problems.
 
 I enjoy working across the entire software stack—from frontend and mobile development to blockchain infrastructure, game development, automation, and AI-powered applications.
 
