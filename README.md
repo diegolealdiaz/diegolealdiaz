@@ -1,5 +1,5 @@
 
-![banner](https://raw.githubusercontent.com/diegolealdiaz/diegolealdiaz/main/assets/github-banner.png)
+![banner](https://github.com/diegolealdiaz/diegolealdiaz/blob/master/assets/github-banner.png)
 
 # Hi there! 👋
 
